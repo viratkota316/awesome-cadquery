@@ -75,6 +75,7 @@ the [dl4to](https://github.com/dl4to/dl4to) library.
 * [MCP Server](https://github.com/CadQuery/cadquery-contrib/tree/master/mcp-server) - A Model Context Protocol server that enables AI assistants like Claude to execute CadQuery scripts and render 3D CAD models.
 * [CadQuery LLM Skill](https://github.com/jmwright/cadquery-llm-skill) - A skill that helps LLMs write correct, idiomatic CadQuery code.
 * [SOMA](https://github.com/Kai-Jungsthoefel/SOMA) - Desktop app where your own AI agent (Claude Code, Codex, Gemini CLI, ...) writes CadQuery models in a built-in terminal, with a live 3D viewer, visual feedback by clicking, measuring or sketching on the model, and STL/STEP export.
+* [FabRouter](https://github.com/FabRouter/fabrouter) - MCP server that takes the CadQuery/build123d parts an AI agent writes to something a shop can make: manufacturability checks for CNC, laser/bend, SLS/MJF and FDM (each issue located, with a fix), STEP/STL and dimensioned PDF drawings, rough price estimates, assembly fit checks and RFQ packs. [![CI](https://github.com/FabRouter/fabrouter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/FabRouter/fabrouter/actions/workflows/ci.yml)
 
 ## Style Guides
 
